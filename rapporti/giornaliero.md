@@ -10,10 +10,10 @@ Direzione -1 = non disponibile: conta fra le assenze, senza avvisi di fuori scal
 
 | Stazione | Ultima velocità UTC | Ritardo h | Direzione N/D nel campione QC | Ore valide 30 / 365 giorni |
 |---|---|---|---|---|
-| Genova - Porto Antico | 2026-12-16T01:00:00+00:00 | 0.6 | 307 | 698 / 8453 |
-| La Spezia | 2026-12-16T01:00:00+00:00 | 0.6 | 358 | 693 / 8403 |
-| Portovenere | 2026-12-16T01:00:00+00:00 | 0.6 | 320 | 696 / 8440 |
-| Luni - Provasco | 2026-12-16T01:00:00+00:00 | 0.6 | 210 | 700 / 8550 |
+| Genova - Porto Antico | 2026-12-16T10:00:00+00:00 | 6.3 | 307 | 698 / 8453 |
+| La Spezia | 2026-12-16T10:00:00+00:00 | 6.3 | 358 | 693 / 8403 |
+| Portovenere | 2026-12-16T10:00:00+00:00 | 6.3 | 320 | 696 / 8440 |
+| Luni - Provasco | 2026-12-16T10:00:00+00:00 | 6.3 | 210 | 700 / 8550 |
 
 ## Avvisi
 
@@ -77,7 +77,7 @@ Nessuno.
 | La Spezia | 365 | icon2i | 1 | 3015 | 1.95 | 41.4 |
 | Portovenere | 30 | icon2i | 0 | 696 | 2.36 | 37.0 |
 | Portovenere | 30 | iconeu | 0 | 696 | 2.84 | 36.3 |
-| Portovenere | 30 | ecmwf | 0 | 696 | 3.29 | 50.8 |
+| Portovenere | 30 | ecmwf | 0 | 696 | 3.29 | 50.7 |
 | Portovenere | 30 | icon2i | 1 | 696 | 2.37 | 40.7 |
 | Portovenere | 30 | iconeu | 1 | 696 | 2.87 | 36.3 |
 | Portovenere | 30 | ecmwf | 1 | 696 | 3.13 | 50.1 |
