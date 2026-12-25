@@ -1,6 +1,6 @@
 # Raccolta e verifica giornaliera
 
-Data UTC: 2026-12-24
+Data UTC: 2026-12-25
 
 Quota stimata: 8280 chiamate/giorno (senza retry o corse manuali).
 
@@ -10,10 +10,10 @@ Direzione -1 = non disponibile: conta fra le assenze, senza avvisi di fuori scal
 
 | Stazione | Ultima velocità UTC | Ritardo h | Direzione N/D nel campione QC | Ore valide 30 / 365 giorni |
 |---|---|---|---|---|
-| Genova - Porto Antico | 2026-12-24T10:00:00+00:00 | 2.8 | 308 | 700 / 8452 |
-| La Spezia | 2026-12-24T10:00:00+00:00 | 2.8 | 357 | 695 / 8404 |
-| Portovenere | 2026-12-24T10:00:00+00:00 | 2.8 | 322 | 701 / 8438 |
-| Luni - Provasco | 2026-12-24T10:00:00+00:00 | 2.8 | 206 | 702 / 8554 |
+| Genova - Porto Antico | 2026-12-25T10:00:00+00:00 | 2.7 | 311 | 698 / 8450 |
+| La Spezia | 2026-12-25T10:00:00+00:00 | 2.7 | 358 | 693 / 8403 |
+| Portovenere | 2026-12-25T10:00:00+00:00 | 2.7 | 323 | 702 / 8438 |
+| Luni - Provasco | 2026-12-25T10:00:00+00:00 | 2.7 | 207 | 700 / 8553 |
 
 ## Avvisi
 
@@ -23,107 +23,107 @@ Nessuno.
 
 | Stazione | Finestra | Modello | Giorno | N | MAE kn | MAE direzione ° |
 |---|---|---|---|---|---|---|
-| Genova - Porto Antico | 30 | icon2i | 0 | 700 | 2.14 | 18.2 |
-| Genova - Porto Antico | 30 | iconeu | 0 | 700 | 2.78 | 16.9 |
-| Genova - Porto Antico | 30 | ecmwf | 0 | 700 | 2.45 | 23.1 |
-| Genova - Porto Antico | 30 | icon2i | 1 | 700 | 2.33 | 20.1 |
-| Genova - Porto Antico | 30 | iconeu | 1 | 700 | 2.86 | 18.0 |
-| Genova - Porto Antico | 30 | ecmwf | 1 | 700 | 2.65 | 24.9 |
-| Genova - Porto Antico | 30 | icon2i | 2 | 700 | 2.42 | 20.5 |
-| Genova - Porto Antico | 30 | iconeu | 2 | 700 | 2.96 | 21.1 |
-| Genova - Porto Antico | 30 | ecmwf | 2 | 700 | 2.68 | 28.3 |
-| Genova - Porto Antico | 30 | aromehd | 0 | 700 | 2.33 | 15.6 |
-| Genova - Porto Antico | 30 | icon2i | 0 | 700 | 2.14 | 18.2 |
-| Genova - Porto Antico | 30 | aromehd | 1 | 700 | 2.51 | 19.3 |
-| Genova - Porto Antico | 30 | icon2i | 1 | 700 | 2.33 | 20.1 |
-| Genova - Porto Antico | 365 | icon2i | 0 | 8452 | 1.77 | 22.3 |
-| Genova - Porto Antico | 365 | iconeu | 0 | 8452 | 2.15 | 24.7 |
-| Genova - Porto Antico | 365 | ecmwf | 0 | 8452 | 2.03 | 28.7 |
-| Genova - Porto Antico | 365 | icon2i | 1 | 7362 | 1.91 | 22.9 |
-| Genova - Porto Antico | 365 | iconeu | 1 | 7362 | 2.32 | 26.4 |
-| Genova - Porto Antico | 365 | ecmwf | 1 | 7362 | 2.17 | 29.7 |
-| Genova - Porto Antico | 365 | icon2i | 2 | 7261 | 2.02 | 24.7 |
-| Genova - Porto Antico | 365 | iconeu | 2 | 7261 | 2.43 | 28.1 |
-| Genova - Porto Antico | 365 | ecmwf | 2 | 7261 | 2.22 | 29.8 |
-| Genova - Porto Antico | 365 | aromehd | 0 | 3242 | 1.97 | 20.2 |
-| Genova - Porto Antico | 365 | icon2i | 0 | 3242 | 1.8 | 22.3 |
-| Genova - Porto Antico | 365 | aromehd | 1 | 3235 | 2.16 | 23.4 |
-| Genova - Porto Antico | 365 | icon2i | 1 | 3235 | 1.96 | 23.6 |
-| La Spezia | 30 | icon2i | 0 | 695 | 1.87 | 42.3 |
-| La Spezia | 30 | iconeu | 0 | 695 | 1.68 | 40.9 |
-| La Spezia | 30 | ecmwf | 0 | 695 | 4.38 | 48.7 |
-| La Spezia | 30 | icon2i | 1 | 695 | 1.81 | 44.3 |
-| La Spezia | 30 | iconeu | 1 | 695 | 1.78 | 37.9 |
-| La Spezia | 30 | ecmwf | 1 | 695 | 4.3 | 49.7 |
-| La Spezia | 30 | icon2i | 2 | 695 | 1.92 | 41.1 |
-| La Spezia | 30 | iconeu | 2 | 695 | 1.84 | 39.8 |
-| La Spezia | 30 | ecmwf | 2 | 695 | 4.4 | 53.0 |
-| La Spezia | 30 | aromehd | 0 | 695 | 1.53 | 33.0 |
-| La Spezia | 30 | icon2i | 0 | 695 | 1.87 | 42.3 |
-| La Spezia | 30 | aromehd | 1 | 695 | 1.7 | 39.8 |
-| La Spezia | 30 | icon2i | 1 | 695 | 1.81 | 44.3 |
-| La Spezia | 365 | icon2i | 0 | 8404 | 2.22 | 36.1 |
-| La Spezia | 365 | iconeu | 0 | 8404 | 2.29 | 39.5 |
-| La Spezia | 365 | ecmwf | 0 | 8404 | 3.94 | 53.0 |
-| La Spezia | 365 | icon2i | 1 | 7310 | 2.14 | 39.5 |
-| La Spezia | 365 | iconeu | 1 | 7310 | 2.25 | 40.6 |
-| La Spezia | 365 | ecmwf | 1 | 7310 | 3.9 | 55.4 |
-| La Spezia | 365 | icon2i | 2 | 7206 | 2.2 | 40.1 |
-| La Spezia | 365 | iconeu | 2 | 7206 | 2.28 | 41.6 |
-| La Spezia | 365 | ecmwf | 2 | 7206 | 3.94 | 57.3 |
-| La Spezia | 365 | aromehd | 0 | 3209 | 1.79 | 32.2 |
-| La Spezia | 365 | icon2i | 0 | 3209 | 2.01 | 39.5 |
-| La Spezia | 365 | aromehd | 1 | 3201 | 1.87 | 37.6 |
-| La Spezia | 365 | icon2i | 1 | 3201 | 2.0 | 41.5 |
-| Portovenere | 30 | icon2i | 0 | 701 | 2.42 | 36.6 |
-| Portovenere | 30 | iconeu | 0 | 701 | 2.86 | 36.3 |
-| Portovenere | 30 | ecmwf | 0 | 701 | 3.18 | 48.0 |
-| Portovenere | 30 | icon2i | 1 | 701 | 2.44 | 38.8 |
-| Portovenere | 30 | iconeu | 1 | 701 | 2.89 | 37.7 |
-| Portovenere | 30 | ecmwf | 1 | 701 | 3.27 | 48.2 |
-| Portovenere | 30 | icon2i | 2 | 701 | 2.44 | 37.8 |
-| Portovenere | 30 | iconeu | 2 | 701 | 2.96 | 36.9 |
-| Portovenere | 30 | ecmwf | 2 | 701 | 3.44 | 50.6 |
-| Portovenere | 30 | aromehd | 0 | 701 | 2.37 | 33.0 |
-| Portovenere | 30 | icon2i | 0 | 701 | 2.42 | 36.6 |
-| Portovenere | 30 | aromehd | 1 | 701 | 2.49 | 38.0 |
-| Portovenere | 30 | icon2i | 1 | 701 | 2.44 | 38.8 |
-| Portovenere | 365 | icon2i | 0 | 8438 | 2.3 | 33.3 |
-| Portovenere | 365 | iconeu | 0 | 8438 | 2.82 | 36.9 |
-| Portovenere | 365 | ecmwf | 0 | 8438 | 2.98 | 45.2 |
-| Portovenere | 365 | icon2i | 1 | 7348 | 2.36 | 34.7 |
-| Portovenere | 365 | iconeu | 1 | 7348 | 2.9 | 37.3 |
-| Portovenere | 365 | ecmwf | 1 | 7348 | 2.94 | 45.8 |
-| Portovenere | 365 | icon2i | 2 | 7233 | 2.41 | 35.1 |
-| Portovenere | 365 | iconeu | 2 | 7233 | 2.94 | 38.4 |
-| Portovenere | 365 | ecmwf | 2 | 7233 | 3.03 | 47.1 |
-| Portovenere | 365 | aromehd | 0 | 3233 | 2.25 | 33.3 |
-| Portovenere | 365 | icon2i | 0 | 3233 | 2.34 | 32.2 |
-| Portovenere | 365 | aromehd | 1 | 3224 | 2.36 | 35.2 |
-| Portovenere | 365 | icon2i | 1 | 3224 | 2.39 | 34.6 |
-| Luni - Provasco | 30 | icon2i | 0 | 702 | 1.43 | 32.5 |
-| Luni - Provasco | 30 | iconeu | 0 | 702 | 1.31 | 46.2 |
-| Luni - Provasco | 30 | ecmwf | 0 | 702 | 1.93 | 49.5 |
-| Luni - Provasco | 30 | icon2i | 1 | 702 | 1.55 | 36.7 |
-| Luni - Provasco | 30 | iconeu | 1 | 702 | 1.37 | 45.6 |
-| Luni - Provasco | 30 | ecmwf | 1 | 702 | 1.93 | 50.8 |
-| Luni - Provasco | 30 | icon2i | 2 | 702 | 1.46 | 36.3 |
-| Luni - Provasco | 30 | iconeu | 2 | 702 | 1.43 | 47.7 |
-| Luni - Provasco | 30 | ecmwf | 2 | 702 | 1.88 | 51.8 |
-| Luni - Provasco | 30 | aromehd | 0 | 702 | 1.73 | 30.3 |
-| Luni - Provasco | 30 | icon2i | 0 | 702 | 1.43 | 32.5 |
-| Luni - Provasco | 30 | aromehd | 1 | 702 | 1.96 | 33.1 |
-| Luni - Provasco | 30 | icon2i | 1 | 702 | 1.55 | 36.7 |
-| Luni - Provasco | 365 | icon2i | 0 | 8554 | 1.38 | 31.3 |
-| Luni - Provasco | 365 | iconeu | 0 | 8554 | 1.53 | 43.9 |
-| Luni - Provasco | 365 | ecmwf | 0 | 8554 | 2.06 | 51.6 |
-| Luni - Provasco | 365 | icon2i | 1 | 7443 | 1.4 | 33.1 |
-| Luni - Provasco | 365 | iconeu | 1 | 7443 | 1.55 | 45.4 |
-| Luni - Provasco | 365 | ecmwf | 1 | 7443 | 2.03 | 51.2 |
-| Luni - Provasco | 365 | icon2i | 2 | 7337 | 1.46 | 34.6 |
-| Luni - Provasco | 365 | iconeu | 2 | 7337 | 1.62 | 47.7 |
-| Luni - Provasco | 365 | ecmwf | 2 | 7337 | 2.04 | 52.8 |
-| Luni - Provasco | 365 | aromehd | 0 | 3267 | 1.7 | 34.1 |
-| Luni - Provasco | 365 | icon2i | 0 | 3267 | 1.33 | 31.9 |
-| Luni - Provasco | 365 | aromehd | 1 | 3259 | 1.84 | 36.5 |
-| Luni - Provasco | 365 | icon2i | 1 | 3259 | 1.35 | 33.9 |
+| Genova - Porto Antico | 30 | icon2i | 0 | 698 | 2.13 | 18.2 |
+| Genova - Porto Antico | 30 | iconeu | 0 | 698 | 2.78 | 17.5 |
+| Genova - Porto Antico | 30 | ecmwf | 0 | 698 | 2.39 | 23.1 |
+| Genova - Porto Antico | 30 | icon2i | 1 | 698 | 2.31 | 20.6 |
+| Genova - Porto Antico | 30 | iconeu | 1 | 698 | 2.85 | 18.6 |
+| Genova - Porto Antico | 30 | ecmwf | 1 | 698 | 2.6 | 25.1 |
+| Genova - Porto Antico | 30 | icon2i | 2 | 698 | 2.42 | 21.1 |
+| Genova - Porto Antico | 30 | iconeu | 2 | 698 | 2.96 | 21.8 |
+| Genova - Porto Antico | 30 | ecmwf | 2 | 698 | 2.63 | 28.7 |
+| Genova - Porto Antico | 30 | aromehd | 0 | 698 | 2.33 | 16.0 |
+| Genova - Porto Antico | 30 | icon2i | 0 | 698 | 2.13 | 18.2 |
+| Genova - Porto Antico | 30 | aromehd | 1 | 698 | 2.49 | 19.2 |
+| Genova - Porto Antico | 30 | icon2i | 1 | 698 | 2.31 | 20.6 |
+| Genova - Porto Antico | 365 | icon2i | 0 | 8450 | 1.76 | 22.3 |
+| Genova - Porto Antico | 365 | iconeu | 0 | 8450 | 2.15 | 24.7 |
+| Genova - Porto Antico | 365 | ecmwf | 0 | 8450 | 2.03 | 28.8 |
+| Genova - Porto Antico | 365 | icon2i | 1 | 7360 | 1.9 | 23.0 |
+| Genova - Porto Antico | 365 | iconeu | 1 | 7360 | 2.31 | 26.5 |
+| Genova - Porto Antico | 365 | ecmwf | 1 | 7360 | 2.17 | 29.7 |
+| Genova - Porto Antico | 365 | icon2i | 2 | 7259 | 2.02 | 24.8 |
+| Genova - Porto Antico | 365 | iconeu | 2 | 7259 | 2.42 | 28.2 |
+| Genova - Porto Antico | 365 | ecmwf | 2 | 7259 | 2.22 | 29.9 |
+| Genova - Porto Antico | 365 | aromehd | 0 | 3264 | 1.97 | 20.2 |
+| Genova - Porto Antico | 365 | icon2i | 0 | 3264 | 1.8 | 22.3 |
+| Genova - Porto Antico | 365 | aromehd | 1 | 3257 | 2.16 | 23.5 |
+| Genova - Porto Antico | 365 | icon2i | 1 | 3257 | 1.95 | 23.7 |
+| La Spezia | 30 | icon2i | 0 | 693 | 1.84 | 42.2 |
+| La Spezia | 30 | iconeu | 0 | 693 | 1.67 | 40.7 |
+| La Spezia | 30 | ecmwf | 0 | 693 | 4.29 | 47.9 |
+| La Spezia | 30 | icon2i | 1 | 693 | 1.78 | 44.7 |
+| La Spezia | 30 | iconeu | 1 | 693 | 1.76 | 37.5 |
+| La Spezia | 30 | ecmwf | 1 | 693 | 4.23 | 48.6 |
+| La Spezia | 30 | icon2i | 2 | 693 | 1.89 | 41.3 |
+| La Spezia | 30 | iconeu | 2 | 693 | 1.83 | 39.7 |
+| La Spezia | 30 | ecmwf | 2 | 693 | 4.3 | 52.1 |
+| La Spezia | 30 | aromehd | 0 | 693 | 1.54 | 32.6 |
+| La Spezia | 30 | icon2i | 0 | 693 | 1.84 | 42.2 |
+| La Spezia | 30 | aromehd | 1 | 693 | 1.7 | 39.4 |
+| La Spezia | 30 | icon2i | 1 | 693 | 1.78 | 44.7 |
+| La Spezia | 365 | icon2i | 0 | 8403 | 2.22 | 36.1 |
+| La Spezia | 365 | iconeu | 0 | 8403 | 2.29 | 39.6 |
+| La Spezia | 365 | ecmwf | 0 | 8403 | 3.92 | 53.2 |
+| La Spezia | 365 | icon2i | 1 | 7309 | 2.14 | 39.6 |
+| La Spezia | 365 | iconeu | 1 | 7309 | 2.24 | 40.8 |
+| La Spezia | 365 | ecmwf | 1 | 7309 | 3.89 | 55.6 |
+| La Spezia | 365 | icon2i | 2 | 7205 | 2.2 | 40.1 |
+| La Spezia | 365 | iconeu | 2 | 7205 | 2.28 | 41.8 |
+| La Spezia | 365 | ecmwf | 2 | 7205 | 3.93 | 57.5 |
+| La Spezia | 365 | aromehd | 0 | 3231 | 1.78 | 32.2 |
+| La Spezia | 365 | icon2i | 0 | 3231 | 2.0 | 39.5 |
+| La Spezia | 365 | aromehd | 1 | 3223 | 1.87 | 37.6 |
+| La Spezia | 365 | icon2i | 1 | 3223 | 1.99 | 41.5 |
+| Portovenere | 30 | icon2i | 0 | 702 | 2.37 | 37.4 |
+| Portovenere | 30 | iconeu | 0 | 702 | 2.78 | 36.8 |
+| Portovenere | 30 | ecmwf | 0 | 702 | 3.18 | 46.0 |
+| Portovenere | 30 | icon2i | 1 | 702 | 2.39 | 39.5 |
+| Portovenere | 30 | iconeu | 1 | 702 | 2.8 | 38.4 |
+| Portovenere | 30 | ecmwf | 1 | 702 | 3.28 | 46.5 |
+| Portovenere | 30 | icon2i | 2 | 702 | 2.4 | 39.1 |
+| Portovenere | 30 | iconeu | 2 | 702 | 2.88 | 37.9 |
+| Portovenere | 30 | ecmwf | 2 | 702 | 3.43 | 48.7 |
+| Portovenere | 30 | aromehd | 0 | 702 | 2.34 | 32.9 |
+| Portovenere | 30 | icon2i | 0 | 702 | 2.37 | 37.4 |
+| Portovenere | 30 | aromehd | 1 | 702 | 2.45 | 37.7 |
+| Portovenere | 30 | icon2i | 1 | 702 | 2.39 | 39.5 |
+| Portovenere | 365 | icon2i | 0 | 8438 | 2.29 | 33.3 |
+| Portovenere | 365 | iconeu | 0 | 8438 | 2.8 | 36.9 |
+| Portovenere | 365 | ecmwf | 0 | 8438 | 2.98 | 45.3 |
+| Portovenere | 365 | icon2i | 1 | 7348 | 2.35 | 34.8 |
+| Portovenere | 365 | iconeu | 1 | 7348 | 2.88 | 37.3 |
+| Portovenere | 365 | ecmwf | 1 | 7348 | 2.94 | 46.0 |
+| Portovenere | 365 | icon2i | 2 | 7233 | 2.4 | 35.2 |
+| Portovenere | 365 | iconeu | 2 | 7233 | 2.93 | 38.5 |
+| Portovenere | 365 | ecmwf | 2 | 7233 | 3.02 | 47.1 |
+| Portovenere | 365 | aromehd | 0 | 3257 | 2.24 | 33.2 |
+| Portovenere | 365 | icon2i | 0 | 3257 | 2.33 | 32.2 |
+| Portovenere | 365 | aromehd | 1 | 3248 | 2.35 | 35.2 |
+| Portovenere | 365 | icon2i | 1 | 3248 | 2.39 | 34.6 |
+| Luni - Provasco | 30 | icon2i | 0 | 700 | 1.44 | 32.2 |
+| Luni - Provasco | 30 | iconeu | 0 | 700 | 1.31 | 46.0 |
+| Luni - Provasco | 30 | ecmwf | 0 | 700 | 1.88 | 48.4 |
+| Luni - Provasco | 30 | icon2i | 1 | 700 | 1.55 | 36.3 |
+| Luni - Provasco | 30 | iconeu | 1 | 700 | 1.37 | 45.5 |
+| Luni - Provasco | 30 | ecmwf | 1 | 700 | 1.89 | 50.0 |
+| Luni - Provasco | 30 | icon2i | 2 | 700 | 1.47 | 36.0 |
+| Luni - Provasco | 30 | iconeu | 2 | 700 | 1.42 | 47.2 |
+| Luni - Provasco | 30 | ecmwf | 2 | 700 | 1.84 | 50.9 |
+| Luni - Provasco | 30 | aromehd | 0 | 700 | 1.74 | 30.8 |
+| Luni - Provasco | 30 | icon2i | 0 | 700 | 1.44 | 32.2 |
+| Luni - Provasco | 30 | aromehd | 1 | 700 | 1.97 | 33.0 |
+| Luni - Provasco | 30 | icon2i | 1 | 700 | 1.55 | 36.3 |
+| Luni - Provasco | 365 | icon2i | 0 | 8553 | 1.37 | 31.2 |
+| Luni - Provasco | 365 | iconeu | 0 | 8553 | 1.52 | 43.9 |
+| Luni - Provasco | 365 | ecmwf | 0 | 8553 | 2.06 | 51.6 |
+| Luni - Provasco | 365 | icon2i | 1 | 7442 | 1.4 | 33.0 |
+| Luni - Provasco | 365 | iconeu | 1 | 7442 | 1.55 | 45.4 |
+| Luni - Provasco | 365 | ecmwf | 1 | 7442 | 2.03 | 51.2 |
+| Luni - Provasco | 365 | icon2i | 2 | 7336 | 1.45 | 34.5 |
+| Luni - Provasco | 365 | iconeu | 2 | 7336 | 1.61 | 47.6 |
+| Luni - Provasco | 365 | ecmwf | 2 | 7336 | 2.03 | 52.8 |
+| Luni - Provasco | 365 | aromehd | 0 | 3289 | 1.7 | 34.1 |
+| Luni - Provasco | 365 | icon2i | 0 | 3289 | 1.33 | 31.9 |
+| Luni - Provasco | 365 | aromehd | 1 | 3281 | 1.83 | 36.5 |
+| Luni - Provasco | 365 | icon2i | 1 | 3281 | 1.35 | 33.8 |
